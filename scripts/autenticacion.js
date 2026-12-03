@@ -6,7 +6,7 @@ function esAdmin(usuarioIngresado, contrasenaIngresada) {
            contrasenaIngresada === CONTRASENA;
 }
 
-export function acceso() {
+export default function acceso() {
     for (let intento = 1; intento <= 3; intento++) {
         let usuarioIngresado = prompt("Ingrese su usuario:");
 
